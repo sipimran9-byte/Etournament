@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile football Tournament ,The Brand new Hosting ✌🏻Play Fun And Win Prizes</title>
+  <style>
+    :root {
+      --bg-dark: #09132b;
+      --bg-navy: #12234a;
+      --bg-plum: #2b0c2b;
+      --pink: #ff5ca8;
+      --pink-soft: #ffc4e1;
+      --gold: #ffd166;
+      --gold-light: #fff3c4;
+      --gold-deep: #b88114;
+      --silver: #e2e8f0;
+      --bronze: #f59e0b;
+      --panel: rgba(11, 20, 44, 0.84);
+      --panel-dark: rgba(8, 14, 32, 0.92);
+      --border: rgba(255, 209, 102, 0.55);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --ok: #34d399;
+      --wait: #fbbf24;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      background-color: var(--bg-dark);
+      background-image:
+        linear-gradient(180deg, rgba(7, 13, 30, 0.78) 0%, rgba(13, 24, 52, 0.84) 48%, rgba(28, 10, 36, 0.90) 100%),
+        url("IMG_0215.jpeg"),
+        radial-gradient(circle at 18% 12%, rgba(96, 165, 250, 0.35), transparent 42%),
+        radial-gradient(circle at 82% 14%, rgba(255, 92, 168, 0.25), transparent 42%),
+        linear-gradient(145deg, #070e22 0%, #152957 52%, #2c0e32 100%);
+      background-size: cover, cover, auto, auto, auto;
+      background-position: center, center top, center, center, center;
+      background-attachment: fixed;
+      padding-bottom: 3.5rem;
+      line-height: 1.5;
+    }
+
+    .gold-foil {
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 52%, #e09f1f 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Header & Nav Box */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(12px);
+      background: rgba(7, 13, 30, 0.88);
+      border-bottom: 1.5px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.7rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .top-banner-pill {
+      width: 100%;
+      max-width: 960px;
+      text-align: center;
+      padding: 0.52rem 1rem;
+      border-radius: 10px;
+      background: linear-gradient(90deg, rgba(255, 209, 102, 0.16), rgba(255, 92, 168, 0.18), rgba(255, 209, 102, 0.16));
+      border: 1px solid var(--gold);
+      font-weight: 800;
+      font-size: clamp(0.84rem, 2vw, 1.05rem);
+      letter-spacing: 0.4px;
+      color: var(--gold-light);
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.45rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 0.34rem 0.75rem;
+      border-radius: 7px;
+      background: rgba(18, 35, 74, 0.75);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      transition: 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1.35rem 1.15rem 0;
+    }
+
+    /* Hero Box */
+    .hero-box {
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      border: 2px solid var(--gold);
+      background:
+        linear-gradient(135deg, rgba(11, 22, 50, 0.84), rgba(56, 13, 46, 0.76)),
+        var(--panel);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55), 0 0 24px rgba(255, 209, 102, 0.18);
+      padding: 1.65rem 1.35rem;
+      margin-bottom: 1.5rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      gap: 1.35rem;
+    }
+
+    .hero-title-box {
+      display: inline-block;
+      padding: 0.75rem 1.15rem;
+      border-radius: 12px;
+      background: linear-gradient(180deg, rgba(255, 209, 102, 0.18), rgba(10, 18, 38, 0.88));
+      border: 1.5px solid var(--gold);
+      margin-bottom: 0.65rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 3.3vw, 2.25rem);
+      font-weight: 900;
+      line-height: 1.18;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-sub-pill {
+      display: inline-block;
+      padding: 0.32rem 0.85rem;
+      border-radius: 8px;
+      background: rgba(8, 15, 34, 0.9);
+      border: 1px solid rgba(255, 209, 102, 0.55);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 0.65rem;
+    }
+
+    .staff-line {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .staff-line strong {
+      color: var(--gold);
+    }
+
+    /* Tier Cards */
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tier-card {
+      text-align: center;
+      background: var(--panel);
+      border: 1.5px solid rgba(255, 209, 102, 0.42);
+      border-radius: 16px;
+      padding: 1.15rem 1rem;
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 0.14s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .tier-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+
+    .tier-card.active {
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 24px rgba(255, 209, 102, 0.28);
+      background: linear-gradient(160deg, rgba(255, 209, 102, 0.14), rgba(14, 26, 58, 0.92));
+    }
+
+    .tier-heading {
+      font-size: 1.12rem;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-top: 0.35rem;
+    }
+
+    .t-gold { color: var(--gold); }
+    .t-silver { color: var(--silver); }
+    .t-bronze { color: #fb923c; }
+
+    .tier-ticket {
+      font-size: 0.84rem;
+      color: var(--pink-soft);
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .tier-lines {
+      font-size: 0.88rem;
+      line-height: 1.48;
+      color: var(--text);
+    }
+
+    .tier-lines strong {
+      color: var(--gold-light);
+    }
+
+    /* Section & Box Styling */
+    section {
+      margin-bottom: 1.65rem;
+    }
+
+    .box-card {
+      background: var(--panel);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 1.2rem 1.25rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    .box-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.55rem 0.85rem;
+      border-radius: 10px;
+      background: rgba(8, 15, 34, 0.85);
+      border: 1px solid rgba(255, 209, 102, 0.42);
+      margin-bottom: 1rem;
+    }
+
+    .box-title {
+      font-size: 1.02rem;
+      font-weight: 900;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    .box-note {
+      font-size: 0.8rem;
+      color: var(--pink-soft);
+      font-weight: 600;
+    }
+
+    .rules-two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 0.75rem 1.25rem;
+      list-style: none;
+    }
+
+    .rules-two-col li {
+      padding: 0.65rem 0.8rem;
+      border-radius: 10px;
+      background: rgba(8, 15, 34, 0.72);
+      border-left: 3px solid var(--gold);
+      font-size: 0.88rem;
+    }
+
+    .rules-two-col li strong {
+      color: var(--gold-light);
+    }
+
+    /* Two-Column Lower Grid for Point Table & Schedule */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    /* Forms & Buttons */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 0.75rem;
+      align-items: end;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+    }
+
+    .field label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    input, select {
+      width: 100%;
+      padding: 0.52rem 0.68rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 209, 102, 0.42);
+      background: var(--panel-dark);
+      color: var(--text);
+      font-size: 0.88rem;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 8px;
+      padding: 0.55rem 0.9rem;
+      font-weight: 800;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-deep));
+      color: #160917;
+    }
+
+    .btn-pink {
+      background: linear-gradient(135deg, var(--pink-soft), var(--pink));
+      color: #160917;
+    }
+
+    .btn-outline {
+      background: rgba(12, 22, 48, 0.8);
+      color: var(--gold-light);
+      border: 1px solid rgba(255, 209, 102, 0.45);
+    }
+
+    .btn-sm {
+      padding: 0.32rem 0.58rem;
+      font-size: 0.76rem;
+    }
+
+    .admin-only {
+      display: none !important;
+    }
+
+    body.can-edit .admin-only {
+      display: inline-flex !important;
+    }
+
+    .admin-only-block {
+      display: none !important;
+    }
+
+    body.can-edit .admin-only-block {
+      display: block !important;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 209, 102, 0.28);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 540px;
+      font-size: 0.85rem;
+    }
+
+    th {
+      background: rgba(255, 209, 102, 0.14);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0.6rem 0.55rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 209, 102, 0.3);
+    }
+
+    td {
+      padding: 0.58rem 0.55rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 0.16rem 0.48rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .pill-paid {
+      color: var(--ok);
+      background: rgba(52, 211, 153, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+
+    .pill-pending {
+      color: var(--wait);
+      background: rgba(251, 191, 36, 0.15);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+    }
+
+    /* Schedule Rows */
+    .match-list {
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .match-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.55rem;
+      padding: 0.68rem 0.8rem;
+      border-radius: 10px;
+      background: rgba(8, 15, 34, 0.8);
+      border: 1px solid rgba(255, 209, 102, 0.28);
+      font-size: 0.85rem;
+    }
+
+    .score-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.28rem;
+      padding: 0.2rem 0.45rem;
+      border-radius: 7px;
+      border: 1px solid var(--gold);
+      background: rgba(18, 35, 74, 0.95);
+    }
+
+    .score-box input {
+      width: 38px;
+      text-align: center;
+      padding: 0.2rem;
+      font-weight: 800;
+      font-size: 0.82rem;
+    }
+
+    .score-box input:disabled {
+      border-color: transparent;
+      background: transparent;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 1.1rem;
+      font-size: 0.86rem;
+    }
+
+    footer {
+      max-width: 1180px;
+      margin: 2rem auto 0;
+      padding: 1.15rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      border-top: 1px solid rgba(255, 209, 102, 0.3);
+      background: rgba(8, 15, 34, 0.8);
+      border-radius: 12px;
+    }
+
+    @media (max-width: 920px) {
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-box {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-box svg {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <div class="top-banner-pill">Mobile football Tournament ,The Brand new Hosting ✌🏻Play Fun And Win Prizes</div>
+      <nav class="nav-links">
+        <a href="#tournaments">Tournaments</a>
+        <a href="#rules">Rules</a>
+        <a href="#reg">Registration</a>
+        <a href="#table">Point Table</a>
+        <a href="#fixtures">Match Schedule</a>
+        <a href="#contact">Contact</a>
+        <button class="btn btn-outline btn-sm admin-only" type="button" onclick="genSchedule()">Auto Schedule</button>
+        <button class="btn btn-outline btn-sm admin-only" type="button" onclick="resetDemo()">Reset</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Hero Box -->
+    <section class="hero-box">
+      <svg width="92" height="104" viewBox="0 0 92 104" fill="none" aria-hidden="true">
+        <path d="M22 14H70V34C70 50 59.5 61 46 61C32.5 61 22 50 22 34V14Z" fill="url(#tGold)" stroke="#fff3c4" stroke-width="2.5"/>
+        <path d="M22 21H10C10 36 16 43 23 43" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+        <path d="M70 21H82C82 36 76 43 69 43" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+        <rect x="39" y="61" width="14" height="14" fill="#d99b1e"/>
+        <rect x="24" y="75" width="44" height="11" rx="3" fill="#182b5c" stroke="#ffd166" stroke-width="2"/>
+        <rect x="18" y="86" width="56" height="9" rx="3" fill="#ff5ca8" stroke="#ffd166" stroke-width="2"/>
+        <defs>
+          <linearGradient id="tGold" x1="22" y1="14" x2="70" y2="61" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fff3c4"/>
+            <stop offset="0.5" stop-color="#ffd166"/>
+            <stop offset="1" stop-color="#b88114"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div>
+        <div class="hero-title-box">
+          <h1 class="gold-foil">Mobile football Tournament ,The Brand new Hosting ✌🏻Play Fun And Win Prizes</h1>
+        </div>
+        <div>
+          <span class="hero-sub-pill">SEASON 1 • OFFICIAL HOSTING • ✌🏻PLAY FUN AND WIN PRIZES</span>
+        </div>
+        <div class="staff-line" id="contact">
+          Organizer: <strong>Imran Ahmed</strong> • Director: <strong>Bayzidur Rahman</strong> • Contact Chief: <strong>ahmedepon@outlook.com</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gold, Silver, Bronze Tournament Boxes -->
+    <section id="tournaments">
+      <div id="tierGrid" class="tier-grid"></div>
+    </section>
+
+    <!-- Rules Box -->
+    <section id="rules">
+      <div class="box-card">
+        <div class="box-header-bar">
+          <h2 class="box-title">Mobile Gaming &amp; Entry Rules</h2>
+          <span class="box-note">Chief Contact: ahmedepon@outlook.com</span>
+        </div>
+        <ul class="rules-two-col">
+          <li><strong>1. First 8 Teams Only Can Join Each Season:</strong> Every season in Gold, Silver, and Bronze is capped at the first 8 registered teams.</li>
+          <li><strong>2. Paid Teams Appear Within 24 Hours:</strong> After the entry fee is paid and verified, the team appears on the website within the next 24 hours.</li>
+          <li><strong>3. Must Be Available on Match Day or Disqualified:</strong> All teams must be present on match day at the scheduled time, otherwise they face disqualification.</li>
+          <li><strong>4. Right Ticket Required for Entry:</strong> Every team must hold the valid ticket for their tournament category (Gold, Silver, or Bronze) to enter matches.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Registration Box -->
+    <section id="reg">
+      <div class="box-card">
+        <div class="box-header-bar">
+          <h2 class="box-title" id="regBoxTitle">Ticket &amp; Entry Fee Registration</h2>
+          <span class="box-note" id="regBoxNote"></span>
+        </div>
+
+        <form id="addPlayerForm" class="form-grid admin-only-block" style="margin-bottom:1rem;">
+          <div class="form-grid">
+            <div class="field">
+              <label for="pName">Player / Captain Name</label>
+              <input id="pName" type="text" placeholder="Enter player name" required />
+            </div>
+            <div class="field">
+              <label for="pTeam">Team Name</label>
+              <input id="pTeam" type="text" placeholder="Enter team name" required />
+            </div>
+            <div class="field">
+              <label for="pTicket">Ticket Category</label>
+              <select id="pTicket" onchange="syncFeeWithTicket()">
+                <option value="Gold Ticket">Gold Ticket (৳500 Entry)</option>
+                <option value="Silver Ticket">Silver Ticket (৳400 Entry)</option>
+                <option value="Bronze Ticket">Bronze Ticket (৳350 Entry)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="pFee">Entry Fee (৳)</label>
+              <input id="pFee" type="number" min="0" step="1" value="500" required />
+            </div>
+            <div class="field">
+              <label for="pStatus">Payment Status</label>
+              <select id="pStatus">
+                <option value="Paid">Paid (Appears within 24h)</option>
+                <option value="Pending">Pending Payment</option>
+              </select>
+            </div>
+            <div class="field">
+              <button class="btn btn-gold" type="submit">+ Add Team</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Team</th>
+                <th>Player</th>
+                <th>Ticket</th>
+                <th>Entry Fee</th>
+                <th>Status</th>
+                <th class="admin-only">Action</th>
+              </tr>
+            </thead>
+            <tbody id="playersBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Point Table & Match Schedule Split Boxes -->
+    <div class="split-grid">
+      <section id="table">
+        <div class="box-card">
+          <div class="box-header-bar">
+            <h2 class="box-title" id="tableBoxTitle">Real-Time Point Table</h2>
+            <span class="box-note">W=3 • D=1 • L=0</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pos</th>
+                  <th>Team Name</th>
+                  <th>Player</th>
+                  <th>Ticket</th>
+                  <th>MP</th>
+                  <th>W</th>
+                  <th>D</th>
+                  <th>L</th>
+                  <th>GD</th>
+                  <th>Pts</th>
+                </tr>
+              </thead>
+              <tbody id="standingsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="fixtures">
+        <div class="box-card">
+          <div class="box-header-bar">
+            <h2 class="box-title" id="fixturesBoxTitle">Match Schedule</h2>
+            <span class="box-note" id="spotCounter">0 / 8 Teams</span>
+          </div>
+
+          <div class="admin-only-block" style="margin-bottom:0.85rem;">
+            <form id="addMatchForm" class="form-grid">
+              <div class="field">
+                <label for="mRound">Round</label>
+                <input id="mRound" type="text" value="Matchday 1" required />
+              </div>
+              <div class="field">
+                <label for="mHome">Home</label>
+                <select id="mHome"></select>
+              </div>
+              <div class="field">
+                <label for="mAway">Away</label>
+                <select id="mAway"></select>
+              </div>
+              <div class="field">
+                <button class="btn btn-pink" type="submit">+ Add</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="matchesBox" class="match-list"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    Mobile football Tournament ,The Brand new Hosting ✌🏻Play Fun And Win Prizes • Organizer: Imran Ahmed • Director: Bayzidur Rahman • Contact Chief: ahmedepon@outlook.com
+  </footer>
+
+  <script>
+    const ALLOW_ORGANIZER_CONTROLS = false;
+    const MAX_TEAMS = 8;
+    const STORAGE_KEY = "mft_brand_new_hosting_taka_v1";
+
+    const TIERS = {
+      gold: {
+        key: "gold",
+        name: "Gold Tournament",
+        titleClass: "t-gold",
+        iconColor: "#ffd166",
+        ticket: "Gold Ticket",
+        fee: 500,
+        firstPrize: "🏆 ৳3,000",
+        secondPrize: "৳1,000"
+      },
+      silver: {
+        key: "silver",
+        name: "Silver Tournament",
+        titleClass: "t-silver",
+        iconColor: "#e2e8f0",
+        ticket: "Silver Ticket",
+        fee: 400,
+        firstPrize: "🏆 ৳2,200",
+        secondPrize: "৳1,000"
+      },
+      bronze: {
+        key: "bronze",
+        name: "Bronze Tournament",
+        titleClass: "t-bronze",
+        iconColor: "#fb923c",
+        ticket: "Bronze Ticket",
+        fee: 350,
+        firstPrize: "🏆 ৳2,000",
+        secondPrize: "৳1,000"
+      }
+    };
+
+    const TICKET_FEES = {
+      "Gold Ticket": 500,
+      "Silver Ticket": 400,
+      "Bronze Ticket": 350
+    };
+
+    const SAMPLE = {
+      activeTier: "gold",
+      tournaments: {
+        gold: {
+          teams: [
+            { id: "g1", name: "Golden Rose FC", player: "Imran Ahmed", ticket: "Gold Ticket", fee: 500, status: "Paid" },
+            { id: "g2", name: "Royal Pink XI", player: "Bayzidur Rahman", ticket: "Gold Ticket", fee: 500, status: "Paid" }
+          ],
+          matches: [
+            { id: "gm1", round: "Matchday 1", home: "g1", away: "g2", hg: 3, ag: 1, done: true }
+          ]
+        },
+        silver: {
+          teams: [
+            { id: "s1", name: "Silver Strikers", player: "Rafiul Hasan", ticket: "Silver Ticket", fee: 400, status: "Paid" },
+            { id: "s2", name: "Arena Royals", player: "Tariq Mia", ticket: "Silver Ticket", fee: 400, status: "Paid" }
+          ],
+          matches: [
+            { id: "sm1", round: "Matchday 1", home: "s1", away: "s2", hg: null, ag: null, done: false }
+          ]
+        },
+        bronze: {
+          teams: [
+            { id: "b1", name: "Bronze United", player: "Nabil Karim", ticket: "Bronze Ticket", fee: 350, status: "Paid" },
+            { id: "b2", name: "Pitch Warriors", player: "Sohan Ahmed", ticket: "Bronze Ticket", fee: 350, status: "Pending" }
+          ],
+          matches: []
+        }
+      }
+    };
+
+    let db = loadDB();
+
+    function loadDB() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.tournaments && parsed.tournaments.gold) {
+            return {
+              activeTier: parsed.activeTier || "gold",
+              tournaments: {
+                gold: parsed.tournaments.gold || { teams: [], matches: [] },
+                silver: parsed.tournaments.silver || { teams: [], matches: [] },
+                bronze: parsed.tournaments.bronze || { teams: [], matches: [] }
+              }
+            };
+          }
+        }
+      } catch (_) {}
+      return structuredClone(SAMPLE);
+    }
+
+    function saveDB() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(db));
+    }
+
+    function esc(v) {
+      return String(v).replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+    }
+
+    function canEdit() {
+      return Boolean(ALLOW_ORGANIZER_CONTROLS);
+    }
+
+    function currentTier() {
+      return TIERS[db.activeTier] || TIERS.gold;
+    }
+
+    function currentData() {
+      return db.tournaments[db.activeTier] || db.tournaments.gold;
+    }
+
+    function selectTier(key) {
+      if (!TIERS[key]) return;
+      db.activeTier = key;
+      const t = TIERS[key];
+      const ticketSel = document.getElementById("pTicket");
+      const feeIn = document.getElementById("pFee");
+      if (ticketSel) ticketSel.value = t.ticket;
+      if (feeIn) feeIn.value = String(t.fee);
+      render();
+    }
+
+    function syncFeeWithTicket() {
+      const ticketSel = document.getElementById("pTicket");
+      const feeIn = document.getElementById("pFee");
+      if (ticketSel && feeIn && TICKET_FEES[ticketSel.value] !== undefined) {
+        feeIn.value = String(TICKET_FEES[ticketSel.value]);
+      }
+    }
+
+    function trophySvg(color) {
+      return `
+        <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true" style="margin:0 auto;display:block">
+          <path d="M12 10H30V18C30 23.5 26 27.5 21 27.5C16 27.5 12 23.5 12 18V10Z" fill="${color}" stroke="#fff3c4" stroke-width="1.5"/>
+          <path d="M12 13H7C7 19 9.5 22 12.5 22" stroke="${color}" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M30 13H35C35 19 32.5 22 29.5 22" stroke="${color}" stroke-width="2.5" stroke-linecap="round"/>
+          <rect x="18" y="27.5" width="6" height="5" fill="${color}"/>
+          <rect x="13" y="32.5" width="16" height="3.5" rx="1.5" fill="${color}"/>
+        </svg>
+      `;
+    }
+
+    function calcTable(teams, matches) {
+      const map = new Map();
+      teams.forEach((t) => {
+        map.set(t.id, {
+          id: t.id, name: t.name, player: t.player, ticket: t.ticket,
+          mp: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, gd: 0, pts: 0
+        });
+      });
+
+      matches.forEach((m) => {
+        if (!m.done) return;
+        const h = map.get(m.home);
+        const a = map.get(m.away);
+        if (!h || !a) return;
+        const hg = Number(m.hg);
+        const ag = Number(m.ag);
+        h.mp++; a.mp++;
+        h.gf += hg; h.ga += ag;
+        a.gf += ag; a.ga += hg;
+        if (hg > ag) { h.w++; h.pts += 3; a.l++; }
+        else if (hg < ag) { a.w++; a.pts += 3; h.l++; }
+        else { h.d++; a.d++; h.pts += 1; a.pts += 1; }
+      });
+
+      return Array.from(map.values())
+        .map((r) => ({ ...r, gd: r.gf - r.ga }))
+        .sort((a, b) => b.pts - a.pts || b.gd - a.gd || b.gf - a.gf || a.name.localeCompare(b.name));
+    }
+
+    function render() {
+      saveDB();
+      document.body.classList.toggle("can-edit", canEdit());
+
+      const tier = currentTier();
+      const data = currentData();
+      const rows = calcTable(data.teams, data.matches);
+
+      document.getElementById("tierGrid").innerHTML = Object.values(TIERS).map((t) => {
+        const count = (db.tournaments[t.key]?.teams || []).length;
+        const active = t.key === db.activeTier ? "active" : "";
+        return `
+          <button type="button" class="tier-card ${active}" onclick="selectTier('${t.key}')">
+            ${trophySvg(t.iconColor)}
+            <div class="tier-heading ${t.titleClass}">${t.name}</div>
+            <div class="tier-ticket">${t.ticket}</div>
+            <div class="tier-lines">
+              Entry Fee: <strong>৳${t.fee}</strong><br />
+              1st Prize: <strong>${t.firstPrize}</strong> • 2nd: <strong>${t.secondPrize}</strong><br />
+              Max <strong>${MAX_TEAMS} Teams</strong> (${count}/${MAX_TEAMS})
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("regBoxTitle").textContent = `${tier.name} — Registration`;
+      document.getElementById("regBoxNote").textContent = `${tier.ticket} (৳${tier.fee}) • ${data.teams.length}/${MAX_TEAMS} Teams`;
+      document.getElementById("tableBoxTitle").textContent = `${tier.name} — Real-Time Point Table`;
+      document.getElementById("fixturesBoxTitle").textContent = `${tier.name} — Match Schedule`;
+      document.getElementById("spotCounter").textContent = `${data.teams.length} / ${MAX_TEAMS} Teams`;
+
+      const opts = data.teams.map((t) => `<option value="${t.id}">${esc(t.name)}</option>`).join("");
+      const hSel = document.getElementById("mHome");
+      const aSel = document.getElementById("mAway");
+      const prevH = hSel.value;
+      const prevA = aSel.value;
+      hSel.innerHTML = opts;
+      aSel.innerHTML = opts;
+      if (prevH && data.teams.some((t) => t.id === prevH)) hSel.value = prevH;
+      if (prevA && data.teams.some((t) => t.id === prevA)) aSel.value = prevA;
+      else if (data.teams.length > 1) aSel.selectedIndex = 1;
+
+      document.getElementById("playersBody").innerHTML = data.teams.length
+        ? data.teams.map((t, i) => {
+            const cls = t.status === "Paid" ? "pill-paid" : "pill-pending";
+            const label = t.status === "Paid" ? "Paid (24h)" : "Pending";
+            const statusCell = canEdit()
+              ? `<button type="button" class="pill ${cls}" style="cursor:pointer" onclick="flipFee('${t.id}')">${label}</button>`
+              : `<span class="pill ${cls}">${label}</span>`;
+            return `
+              <tr>
+                <td>${i + 1}</td>
+                <td><strong>${esc(t.name)}</strong></td>
+                <td>${esc(t.player)}</td>
+                <td>${esc(t.ticket)}</td>
+                <td>৳${Number(t.fee || 0)}</td>
+                <td>${statusCell}</td>
+                <td class="admin-only"><button type="button" class="btn btn-outline btn-sm" onclick="delTeam('${t.id}')">Remove</button></td>
+              </tr>
+            `;
+          }).join("")
+        : `<tr><td colspan="${canEdit() ? 7 : 6}" class="empty">No teams registered yet.</td></tr>`;
+
+      document.getElementById("standingsBody").innerHTML = rows.length
+        ? rows.map((r, i) => `
+            <tr>
+              <td><strong>${i + 1}</strong></td>
+              <td><strong>${esc(r.name)}</strong></td>
+              <td>${esc(r.player)}</td>
+              <td>${esc(r.ticket)}</td>
+              <td>${r.mp}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td>
+              <td>${r.gd > 0 ? "+" + r.gd : r.gd}</td>
+              <td><strong style="color:var(--gold)">${r.pts}</strong></td>
+            </tr>
+          `).join("")
+        : `<tr><td colspan="10" class="empty">No standings yet.</td></tr>`;
+
+      const byId = new Map(data.teams.map((t) => [t.id, t]));
+      const dis = canEdit() ? "" : "disabled";
+      document.getElementById("matchesBox").innerHTML = data.matches.length
+        ? data.matches.map((m) => {
+            const h = byId.get(m.home) || { name: "TBD" };
+            const a = byId.get(m.away) || { name: "TBD" };
+            return `
+              <div class="match-row">
+                <div>
+                  <strong style="color:var(--gold-light);font-size:0.8rem">${esc(m.round)}</strong><br />
+                  <span><strong>${esc(h.name)}</strong> vs <strong>${esc(a.name)}</strong></span>
+                </div>
+                <div style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap">
+                  <div class="score-box">
+                    <input id="hg_${m.id}" type="number" min="0" value="${m.hg ?? ""}" placeholder="-" ${dis} />
+                    <span style="color:var(--gold);font-weight:800">:</span>
+                    <input id="ag_${m.id}" type="number" min="0" value="${m.ag ?? ""}" placeholder="-" ${dis} />
+                  </div>
+                  <button type="button" class="btn btn-gold btn-sm admin-only" onclick="saveScore('${m.id}')">Save</button>
+                  <button type="button" class="btn btn-outline btn-sm admin-only" onclick="delMatch('${m.id}')">✕</button>
+                </div>
+              </div>
+            `;
+          }).join("")
+        : `<div class="empty">No matches scheduled yet.</div>`;
+    }
+
+    document.getElementById("addPlayerForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!canEdit()) return;
+      const data = currentData();
+      if (data.teams.length >= MAX_TEAMS) {
+        alert(`Season cap reached: only the first ${MAX_TEAMS} teams can join each season.`);
+        return;
+      }
+      data.teams.push({
+        id: "t_" + Date.now() + "_" + Math.random().toString(36).slice(2, 5),
+        player: document.getElementById("pName").value.trim(),
+        name: document.getElementById("pTeam").value.trim(),
+        ticket: document.getElementById("pTicket").value,
+        fee: parseFloat(document.getElementById("pFee").value) || 0,
+        status: document.getElementById("pStatus").value
+      });
+      e.target.reset();
+      selectTier(db.activeTier);
+    });
+
+    function flipFee(id) {
+      if (!canEdit()) return;
+      const t = currentData().teams.find((x) => x.id === id);
+      if (t) { t.status = t.status === "Paid" ? "Pending" : "Paid"; render(); }
+    }
+
+    function delTeam(id) {
+      if (!canEdit()) return;
+      const data = currentData();
+      data.teams = data.teams.filter((x) => x.id !== id);
+      data.matches = data.matches.filter((m) => m.home !== id && m.away !== id);
+      render();
+    }
+
+    document.getElementById("addMatchForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!canEdit()) return;
+      const data = currentData();
+      const home = document.getElementById("mHome").value;
+      const away = document.getElementById("mAway").value;
+      if (!home || !away || home === away) return;
+      data.matches.push({
+        id: "m_" + Date.now() + "_" + Math.random().toString(36).slice(2, 5),
+        round: document.getElementById("mRound").value.trim() || "Matchday",
+        home, away, hg: null, ag: null, done: false
+      });
+      render();
+    });
+
+    function saveScore(id) {
+      if (!canEdit()) return;
+      const data = currentData();
+      const hg = document.getElementById("hg_" + id).value;
+      const ag = document.getElementById("ag_" + id).value;
+      if (hg === "" || ag === "") return;
+      const m = data.matches.find((x) => x.id === id);
+      if (m) { m.hg = Math.max(0, parseInt(hg, 10)); m.ag = Math.max(0, parseInt(ag, 10)); m.done = true; render(); }
+    }
+
+    function delMatch(id) {
+      if (!canEdit()) return;
+      const data = currentData();
+      data.matches = data.matches.filter((x) => x.id !== id);
+      render();
+    }
+
+    function genSchedule() {
+      if (!canEdit()) return;
+      const data = currentData();
+      if (data.teams.length < 2) return;
+      const list = [...data.teams];
+      if (list.length % 2 !== 0) list.push(null);
+      const rounds = list.length - 1;
+      const half = list.length / 2;
+      const next = [];
+      for (let r = 0; r < rounds; r++) {
+        for (let i = 0; i < half; i++) {
+          const a = list[i];
+          const b = list[list.length - 1 - i];
+          if (a && b) {
+            next.push({ id: "m_" + Date.now() + "_" + r + "_" + i, round: "Matchday " + (r + 1), home: a.id, away: b.id, hg: null, ag: null, done: false });
+          }
+        }
+        const fixed = list[0];
+        const rest = list.slice(1);
+        rest.unshift(rest.pop());
+        list.splice(0, list.length, fixed, ...rest);
+      }
+      data.matches = next;
+      render();
+    }
+
+    function resetDemo() {
+      if (!canEdit()) return;
+      db = structuredClone(SAMPLE);
+      render();
+    }
+
+    selectTier(db.activeTier);
+  </script>
+</body>
+</html>
